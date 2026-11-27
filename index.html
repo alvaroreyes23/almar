@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ALMAR · Barcelona</title>
+    <link rel="icon" href="fotos/logo.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="barra">
+        <a class="marca" href="#inicio"><img src="fotos/logo-transparente.png" alt=""> ALMAR</a>
+        <nav>
+            <a href="#inicio"><span class="es">Inicio</span><span class="ca">Inici</span><span class="en">Home</span></a>
+            <a href="#servicios"><span class="es">Servicios</span><span class="ca">Serveis</span><span class="en">Services</span></a>
+            <a href="#nosotros"><span class="es">Nosotros</span><span class="ca">Qui som</span><span class="en">About us</span></a>
+            <a href="#tienda"><span class="es">Tienda</span><span class="ca">Botiga</span><span class="en">Shop</span></a>
+            <a href="#contacto"><span class="es">Contacto</span><span class="ca">Contacte</span><span class="en">Contact</span></a>
+        </nav>
+        <div>
+            <select onchange="document.documentElement.lang = this.value">
+                <option value="es">ES</option>
+                <option value="ca">CA</option>
+                <option value="en">EN</option>
+            </select>
+            <button onclick="abrir('cesta')">
+                <img src="fotos/foto-carrito-compra.png" width="16" alt="">
+                <span class="es">Carrito</span><span class="ca">Cistella</span><span class="en">Cart</span>
+                (<span id="contador">0</span>)
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- Inicio -->
+<section id="inicio" class="columnas">
+    <div>
+        <p class="etiqueta es">Ciberseguridad para empresas</p>
+        <p class="etiqueta ca">Ciberseguretat per a empreses</p>
+        <p class="etiqueta en">Cybersecurity for businesses</p>
+        <h1>
+            <span class="es">Tu empresa,<br><em>bien protegida.</em></span>
+            <span class="ca">La teva empresa,<br><em>ben protegida.</em></span>
+            <span class="en">Your business,<br><em>well protected.</em></span>
+        </h1>
+        <p class="es">Desde Barcelona, te ayudamos a proteger tus equipos, tus cuentas y los datos de tu empresa.</p>
+        <p class="ca">Des de Barcelona, t’ajudem a protegir els equips, els comptes i les dades de la teva empresa.</p>
+        <p class="en">From Barcelona, we help protect your computers, accounts and business data.</p>
+        <a class="boton azul" href="#servicios"><span class="es">Ver servicios</span><span class="ca">Veure serveis</span><span class="en">View services</span></a>
+        <a class="boton claro" href="#contacto"><span class="es">Hablar con ALMAR</span><span class="ca">Parlar amb ALMAR</span><span class="en">Talk to ALMAR</span></a>
+    </div>
+    <img src="fotos/logo-transparente.png" alt="ALMAR">
+</section>
+
+<!-- Servicios -->
+<section id="servicios">
+    <h2><span class="es">Servicios</span><span class="ca">Serveis</span><span class="en">Services</span></h2>
+    <div class="tarjetas">
+        <article>
+            <img class="icono" src="fotos/revision.png" alt="">
+            <h3><span class="es">Revisión de seguridad</span><span class="ca">Revisió de seguretat</span><span class="en">Security reviews</span></h3>
+            <p class="es">Revisamos los equipos y los permisos para saber qué conviene corregir primero.</p>
+            <p class="ca">Revisem els equips i els permisos per saber què convé corregir primer.</p>
+            <p class="en">We review devices and access permissions to find what needs fixing first.</p>
+        </article>
+        <article>
+            <img class="icono" src="fotos/copias.png" alt="">
+            <h3><span class="es">Copias de seguridad</span><span class="ca">Còpies de seguretat</span><span class="en">Backups</span></h3>
+            <p class="es">Preparamos copias de tus archivos y comprobamos que puedas recuperarlos.</p>
+            <p class="ca">Preparem còpies dels teus fitxers i comprovem que els puguis recuperar.</p>
+            <p class="en">We back up your files and check that you can restore them.</p>
+        </article>
+        <article>
+            <img class="icono" src="fotos/formacion.png" alt="">
+            <h3><span class="es">Formación del equipo</span><span class="ca">Formació de l’equip</span><span class="en">Staff training</span></h3>
+            <p class="es">Enseñamos a reconocer correos falsos y a compartir archivos con cuidado.</p>
+            <p class="ca">Ensenyem a reconèixer correus falsos i a compartir fitxers amb cura.</p>
+            <p class="en">We teach your team how to spot fake emails and share files safely.</p>
+        </article>
+    </div>
+</section>
+
+<!-- Nosotros -->
+<section id="nosotros" class="columnas">
+    <video controls poster="fotos/copias-321.png">
+        <source src="fotos/copias-321.mp4" type="video/mp4">
+        <track kind="subtitles" src="fotos/copias-es.vtt" srclang="es" label="Español" default>
+        <track kind="subtitles" src="fotos/copias-ca.vtt" srclang="ca" label="Català">
+        <track kind="subtitles" src="fotos/copias-en.vtt" srclang="en" label="English">
+    </video>
+    <div>
+        <h2><span class="es">Sobre nosotros</span><span class="ca">Qui som</span><span class="en">About us</span></h2>
+        <p class="es">Somos una empresa de informática de Barcelona. Damos soporte a pequeños negocios con pocos recursos, grandes empresas y multinacionales.</p>
+        <p class="ca">Som una empresa d’informàtica de Barcelona. Donem suport a petits negocis amb pocs recursos, grans empreses i multinacionals.</p>
+        <p class="en">We are an IT company in Barcelona. We support small businesses on tight budgets, large companies and multinationals.</p>
+        <h3><span class="es">La regla 3-2-1</span><span class="ca">La regla 3-2-1</span><span class="en">The 3-2-1 rule</span></h3>
+        <p class="es">En este vídeo de 18 segundos explicamos cómo guardar tres copias, en dos tipos de soporte y con una copia fuera de la oficina.</p>
+        <p class="ca">En aquest vídeo de 18 segons expliquem com guardar tres còpies, en dos tipus de suport i amb una còpia fora de l’oficina.</p>
+        <p class="en">This 18-second video explains how to keep three copies on two types of media, with one copy outside the office.</p>
+    </div>
+</section>
+
+<!-- Tienda -->
+<section id="tienda">
+    <h2><span class="es">Tienda ALMAR</span><span class="ca">Botiga ALMAR</span><span class="en">ALMAR shop</span></h2>
+    <div class="tarjetas">
+
+        <article class="producto">
+            <img src="fotos/1tb-ssd.png" alt="SSD ALMAR 1 TB">
+            <small>● <span class="es">Disponible</span><span class="ca">Disponible</span><span class="en">In stock</span></small>
+            <h3>SSD ALMAR 1 TB</h3>
+            <p class="es">Para documentos y proyectos del día a día.</p>
+            <p class="ca">Per a documents i projectes del dia a dia.</p>
+            <p class="en">For everyday documents and projects.</p>
+            <strong>75,00 €</strong>
+            <label><span class="es">Cantidad</span><span class="ca">Quantitat</span><span class="en">Quantity</span> <input id="cantidad1" type="number" value="1" min="1"></label>
+            <button onclick="anadir('SSD ALMAR 1 TB', 75, 'cantidad1')"><span class="es">Añadir</span><span class="ca">Afegir</span><span class="en">Add</span></button>
+        </article>
+
+        <article class="producto">
+            <img src="fotos/5tb-ssd.png" alt="SSD ALMAR 5 TB">
+            <small>● <span class="es">Disponible</span><span class="ca">Disponible</span><span class="en">In stock</span></small>
+            <h3>SSD ALMAR 5 TB</h3>
+            <p class="es">Para archivos grandes y copias locales.</p>
+            <p class="ca">Per a fitxers grans i còpies locals.</p>
+            <p class="en">For large files and local backups.</p>
+            <strong><del>375,00 €</del> 300,00 €</strong>
+            <label><span class="es">Cantidad</span><span class="ca">Quantitat</span><span class="en">Quantity</span> <input id="cantidad2" type="number" value="1" min="1"></label>
+            <button onclick="anadir('SSD ALMAR 5 TB', 300, 'cantidad2')"><span class="es">Añadir</span><span class="ca">Afegir</span><span class="en">Add</span></button>
+        </article>
+
+        <article class="producto">
+            <img src="fotos/ram.png" alt="Crucial DDR5 16 GB">
+            <small>● <span class="es">Disponible</span><span class="ca">Disponible</span><span class="en">In stock</span></small>
+            <h3>Crucial DDR5 16 GB</h3>
+            <p class="es">Memoria de sobremesa DDR5 a 5600 MT/s.</p>
+            <p class="ca">Memòria de sobretaula DDR5 a 5600 MT/s.</p>
+            <p class="en">DDR5 desktop memory rated at 5600 MT/s.</p>
+            <strong><del>250,00 €</del> 199,99 €</strong>
+            <label><span class="es">Cantidad</span><span class="ca">Quantitat</span><span class="en">Quantity</span> <input id="cantidad3" type="number" value="1" min="1"></label>
+            <button onclick="anadir('Crucial DDR5 16 GB', 199.99, 'cantidad3')"><span class="es">Añadir</span><span class="ca">Afegir</span><span class="en">Add</span></button>
+        </article>
+
+        <article class="producto">
+            <img src="fotos/antivitus.png" alt="Antivirus ALMAR">
+            <div class="ayuda">
+                <button>i</button>
+                <p>
+                    <span class="es">Básico bloquea virus. Plus protege también enlaces y carpetas. Premium añade soporte 24 h y visitas técnicas.</span>
+                    <span class="ca">Bàsic bloqueja virus. Plus també protegeix enllaços i carpetes. Premium afegeix suport les 24 h i visites tècniques.</span>
+                    <span class="en">Basic blocks viruses. Plus also protects links and folders. Premium adds round-the-clock support and on-site visits.</span>
+                </p>
+            </div>
+            <small><span class="es">Licencia digital</span><span class="ca">Llicència digital</span><span class="en">Digital licence</span></small>
+            <h3>Antivirus ALMAR</h3>
+            <p class="es">Elige tu plan y el tiempo de protección.</p>
+            <p class="ca">Tria el pla i el temps de protecció.</p>
+            <p class="en">Choose your plan and how long you need protection.</p>
+            <strong><span class="es">Desde</span><span class="ca">Des de</span><span class="en">From</span> 9,99 €</strong>
+            <button onclick="abrir('planes')"><span class="es">Elegir plan</span><span class="ca">Triar pla</span><span class="en">Choose a plan</span></button>
+        </article>
+
+    </div>
+    <p id="aviso" hidden><span class="es">Añadido al carrito.</span><span class="ca">Afegit a la cistella.</span><span class="en">Added to cart.</span></p>
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="columnas">
+    <div>
+        <h2><span class="es">¿Hablamos?</span><span class="ca">Parlem?</span><span class="en">Get in touch</span></h2>
+        <p class="es">Cuéntanos qué ocurre y a qué equipos afecta.</p>
+        <p class="ca">Explica’ns què passa i quins equips estan afectats.</p>
+        <p class="en">Tell us what happened and which devices are affected.</p>
+        <a href="mailto:almar.ciberseguridad@gmail.com">almar.ciberseguridad@gmail.com</a><br>
+        <a href="tel:+34912345678">+34 912 345 678</a>
+        <p class="es"><a href="mailto:almar.ciberseguridad@gmail.com?subject=Consulta%20de%20soporte">Escribir a soporte</a></p>
+        <p class="ca"><a href="mailto:almar.ciberseguridad@gmail.com?subject=Consulta%20de%20suport">Escriure a suport</a></p>
+        <p class="en"><a href="mailto:almar.ciberseguridad@gmail.com?subject=Support%20request">Email support</a></p>
+        <p>Plaça de Catalunya, 1 · 08002 Barcelona</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Plaça+de+Catalunya+1+Barcelona" target="_blank"><span class="es">Abrir en Google Maps</span><span class="ca">Obrir a Google Maps</span><span class="en">Open in Google Maps</span></a>
+    </div>
+    <iframe title="Mapa de Barcelona" src="https://www.google.com/maps?q=Plaça+de+Catalunya+1+Barcelona&output=embed"></iframe>
+</section>
+
+<footer>
+    <div class="barra">
+        <img class="logo" src="fotos/logo.png" alt="ALMAR" onclick="abrir('logo-grande')">
+        <a href="https://translate.google.com/" target="_blank">Google Translate</a>
+        <div class="redes">
+            <a href="https://www.instagram.com/" target="_blank"><img src="fotos/Instagram.png" alt="Instagram"></a>
+            <a href="https://www.tiktok.com/" target="_blank"><img src="fotos/Tiktok.png" alt="TikTok"></a>
+            <a href="https://www.facebook.com/" target="_blank"><img src="fotos/Facebook.png" alt="Facebook"></a>
+            <a href="https://x.com/" target="_blank"><img src="fotos/X.png" alt="X"></a>
+            <a href="https://www.youtube.com/" target="_blank"><img src="fotos/Youtube.png" alt="YouTube"></a>
+        </div>
+    </div>
+    <p class="copyright">
+        © 2026 ALMAR ·
+        <span class="es">Todos los derechos reservados</span><span class="ca">Tots els drets reservats</span><span class="en">All rights reserved</span>
+    </p>
+</footer>
+
+<!-- Logo grande -->
+<dialog id="logo-grande" onclick="cerrar('logo-grande')">
+    <img src="fotos/logo.png" alt="ALMAR">
+</dialog>
+
+<!-- Ventana de planes del antivirus -->
+<dialog id="planes">
+    <h2>Antivirus ALMAR</h2>
+    <p><span class="es">Elige una tarifa y escribe la cantidad de licencias.</span><span class="ca">Tria una tarifa i escriu el nombre de llicències.</span><span class="en">Choose a price and enter the number of licences.</span></p>
+    <table>
+        <tr>
+            <th><span class="es">Duración</span><span class="ca">Durada</span><span class="en">Duration</span></th>
+            <th><span class="es">Básico</span><span class="ca">Bàsic</span><span class="en">Basic</span></th>
+            <th>Plus</th>
+            <th>Premium</th>
+        </tr>
+        <tr>
+            <th><span class="es">1 mes</span><span class="ca">1 mes</span><span class="en">1 month</span></th>
+            <td><label><input type="radio" name="plan" value="Básico · 1 mes" data-precio="9.99" checked> 9,99 €</label></td>
+            <td><label><input type="radio" name="plan" value="Plus · 1 mes" data-precio="19.99"> 19,99 €</label></td>
+            <td><label><input type="radio" name="plan" value="Premium · 1 mes" data-precio="29.99"> 29,99 €</label></td>
+        </tr>
+        <tr>
+            <th><span class="es">6 meses</span><span class="ca">6 mesos</span><span class="en">6 months</span></th>
+            <td><label><input type="radio" name="plan" value="Básico · 6 meses" data-precio="56.49"> <del>59,94 €</del> 56,49 €</label></td>
+            <td><label><input type="radio" name="plan" value="Plus · 6 meses" data-precio="107.49"> <del>119,94 €</del> 107,49 €</label></td>
+            <td><label><input type="radio" name="plan" value="Premium · 6 meses" data-precio="157.99"> <del>179,94 €</del> 157,99 €</label></td>
+        </tr>
+        <tr>
+            <th><span class="es">1 año</span><span class="ca">1 any</span><span class="en">1 year</span></th>
+            <td><label><input type="radio" name="plan" value="Básico · 1 año" data-precio="103.99"> <del>119,88 €</del> 103,99 €</label></td>
+            <td><label><input type="radio" name="plan" value="Plus · 1 año" data-precio="208.49"> <del>239,88 €</del> 208,49 €</label></td>
+            <td><label><input type="radio" name="plan" value="Premium · 1 año" data-precio="312.99"> <del>359,88 €</del> 312,99 €</label></td>
+        </tr>
+    </table>
+    <p><span class="es">El precio anual incluye un mes gratis y un descuento adicional.</span><span class="ca">El preu anual inclou un mes gratis i un descompte addicional.</span><span class="en">The annual price includes one free month and an extra discount.</span></p>
+    <details>
+        <summary><span class="es">Qué incluye cada plan</span><span class="ca">Què inclou cada pla</span><span class="en">What each plan includes</span></summary>
+        <p class="es">Básico revisa descargas y bloquea virus. Plus añade protección de enlaces y carpetas. Premium incluye todo lo anterior, revisión de copias, soporte 24 h y visitas de un técnico.</p>
+        <p class="ca">Bàsic revisa descàrregues i bloqueja virus. Plus afegeix protecció d’enllaços i carpetes. Premium inclou tot això, revisió de còpies, suport les 24 h i visites d’un tècnic.</p>
+        <p class="en">Basic scans downloads and blocks viruses. Plus adds link and folder protection. Premium includes all of that, backup checks, 24-hour support and on-site technician visits.</p>
+    </details>
+    <label><span class="es">Cantidad</span><span class="ca">Quantitat</span><span class="en">Quantity</span> <input id="cantidad-plan" type="number" value="1" min="1"></label>
+    <button onclick="anadirPlan()"><span class="es">Añadir</span><span class="ca">Afegir</span><span class="en">Add</span></button>
+    <button class="claro" onclick="cerrar('planes')"><span class="es">Cerrar</span><span class="ca">Tancar</span><span class="en">Close</span></button>
+</dialog>
+
+<!-- Ventana del carrito -->
+<dialog id="cesta">
+    <h2><span class="es">Tu carrito</span><span class="ca">La teva cistella</span><span class="en">Your cart</span></h2>
+    <p id="vacio"><span class="es">Tu carrito está vacío.</span><span class="ca">La teva cistella és buida.</span><span class="en">Your cart is empty.</span></p>
+    <div id="lineas"></div>
+    <p><strong>Total · <span id="total">0,00 €</span></strong></p>
+    <button class="azul"><span class="es">Comprar</span><span class="ca">Comprar</span><span class="en">Buy</span></button>
+    <button class="claro" onclick="cerrar('cesta')"><span class="es">Cerrar</span><span class="ca">Tancar</span><span class="en">Close</span></button>
+</dialog>
+
+<script>
+    let articulos = [];
+
+    function abrir(id) {
+        document.getElementById(id).showModal();
+    }
+
+    function cerrar(id) {
+        document.getElementById(id).close();
+    }
+
+    function euros(numero) {
+        return numero.toFixed(2).replace(".", ",") + " €";
+    }
+
+    function anadir(nombre, precio, idCantidad) {
+        let cantidad = Number(document.getElementById(idCantidad).value);
+        if (cantidad < 1) return;
+        articulos.push({nombre: nombre, precio: precio, cantidad: cantidad});
+        cerrar("planes");
+        document.getElementById("aviso").hidden = false;
+        mostrarCarrito();
+    }
+
+    function anadirPlan() {
+        let plan = document.querySelector("input[name='plan']:checked");
+        anadir("Antivirus " + plan.value, Number(plan.dataset.precio), "cantidad-plan");
+    }
+
+    function quitar(posicion) {
+        articulos.splice(posicion, 1);
+        mostrarCarrito();
+    }
+
+    function mostrarCarrito() {
+        let html = "";
+        let total = 0;
+        let unidades = 0;
+
+        for (let i = 0; i < articulos.length; i++) {
+            let a = articulos[i];
+            let importe = a.precio * a.cantidad;
+            html += "<p>" + a.nombre + " · " + a.cantidad + " × " + euros(a.precio) + " = " + euros(importe)
+                + " <button onclick='quitar(" + i + ")'>✕</button></p>";
+            total += importe;
+            unidades += a.cantidad;
+        }
+
+        document.getElementById("lineas").innerHTML = html;
+        document.getElementById("vacio").hidden = unidades > 0;
+        document.getElementById("contador").textContent = unidades;
+        document.getElementById("total").textContent = euros(total);
+    }
+</script>
+
+</body>
+</html>
